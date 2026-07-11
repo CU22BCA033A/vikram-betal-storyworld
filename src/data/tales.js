@@ -30,6 +30,8 @@ export const TALES = [
       explanation: 'The other two helped, but he alone risked his life in the fight.',
     },
     moral: 'Courage that risks everything counts for the most.',
+    signatureDetail:
+      "The flying chariot trails a ribbon of golden light across the sky; the demon's lair is wreathed in sickly green smoke that clears to warm color the instant Padmavati is freed.",
     sceneBeats: [
       'Court announcement',
       'The kidnapping',
@@ -59,6 +61,8 @@ export const TALES = [
       explanation: 'Each gift was only complete because all four worked together as one.',
     },
     moral: 'Real skill is knowing how to work together.',
+    signatureDetail:
+      "Each brother's skill flashes as its own colored light-trail when used (amber footprints for the tracker, blue sparks for the craftsman, a silver arc for the swordsman, soft green for the healer) — a young child can follow whose turn it is by color alone.",
     sceneBeats: [
       'The lesson with their teacher',
       'The child goes missing',
@@ -88,6 +92,8 @@ export const TALES = [
       explanation: 'The others at least had contact with the thing that hurt them — he had none at all.',
     },
     moral: "Look closely before you believe a boast.",
+    signatureDetail:
+      'The single petal drifts in on an exaggerated slow-motion beat; the far-off-sound test is visualized as a faint ripple of light traveling the length of the hall to reach his ear.',
     sceneBeats: ['The boast', "The king's challenge", 'Each test in turn', 'The verdict'],
   }),
   t({
@@ -106,6 +112,8 @@ export const TALES = [
       explanation: "Her heart chose the prince, but without his friend's cleverness they'd never have found each other.",
     },
     moral: 'Love and cleverness both deserve credit.',
+    signatureDetail:
+      'Each silent gesture hangs in the air for a beat as a soft glowing sign-shape before dissolving, so a child can try to "read" it alongside the friend solving it.',
     sceneBeats: [
       'The lake meeting',
       'The silent gestures',
@@ -130,6 +138,8 @@ export const TALES = [
       explanation: 'True kindness is worth more, not less, for being given without expecting anything back.',
     },
     moral: 'The best kindness expects nothing in return.',
+    signatureDetail:
+      'The only genuinely bustling-crowd scene in the library — colorful sails, hanging lanterns over water, a working-harbor energy that feels different from every palace or forest tale.',
     sceneBeats: ['The disguise', 'The theft', 'The honest help', 'The reveal', 'The reward'],
   }),
   t({
@@ -148,6 +158,8 @@ export const TALES = [
       explanation: 'He helped without being asked and without needing credit.',
     },
     moral: 'The quietest kindness is often the greatest.',
+    signatureDetail:
+      'The ravine is shot low and wide for genuine (kid-safe) scale and height, and each plank of the rope bridge lights up gold the instant it is laid, marking visible progress across the gap.',
     sceneBeats: ['The meeting at the crossroads', 'The ravine', 'Each contribution', "The yaksha's reveal", 'Safe passage'],
   }),
   t({
@@ -166,6 +178,8 @@ export const TALES = [
       explanation: 'The others had reasons of love or friendship — he gave up an easy prize for a stranger’s honesty alone.',
     },
     moral: 'Honesty can move even the most unlikely heart.',
+    signatureDetail:
+      'Unusually silver-bright moonlight on the road, and the thief is deliberately staged relaxed and unthreatening — cloaked, no weapon drawn — so the "danger" reads as narrative tension, not visual menace.',
     sceneBeats: ['The old promise', 'The wedding night', "The husband's choice", 'The road', "The thief's test", 'Safe return'],
   }),
   t({
@@ -188,6 +202,8 @@ export const TALES = [
       explanation: 'The other two acted more like a devoted son and a scholar than a husband.',
     },
     moral: 'Devotion shows most in staying close, day after day.',
+    signatureDetail:
+      'The sacred river glows with hundreds of floating diya lamps; her return to life is shown purely as her silhouette gently filling with warm light — no before/after imagery at all.',
     sceneBeats: ['The friendship', 'Her passing', 'Three kinds of devotion', 'The discovery', 'Her return', 'The choice'],
   }),
   t({
@@ -206,6 +222,8 @@ export const TALES = [
       explanation: 'He leapt in not knowing what waited below; the king leapt in already knowing.',
     },
     moral: 'The bravest step is the one into the unknown.',
+    signatureDetail:
+      'The single splashiest camera move in the whole library — a full, unbroken dive-transition from chaotic surface waves into silent, glowing underwater calm.',
     sceneBeats: ['Years of quiet loyalty', 'The voyage', 'The ocean mystery', 'The dive', 'The undersea kingdom', 'The king follows'],
   }),
   t({
@@ -224,6 +242,8 @@ export const TALES = [
       explanation: "Wisdom isn't only in one grand act — it's the minister's patience and the king's willingness to change.",
     },
     moral: 'Wisdom can teach without ever raising its voice.',
+    signatureDetail:
+      'The wondrous sight gets the site\'s one genuinely dreamlike color grade — desaturated everywhere except the golden tree itself, making it visually unmistakable from any other scene.',
     sceneBeats: ['The rumor', "The minister's quiet choice", 'His travels', 'A wondrous sight far away', 'The king hears of it', 'The king rules in earnest'],
   }),
   t({
@@ -242,6 +262,8 @@ export const TALES = [
       explanation: 'A promise made freely is worth more than convenience found later — that is exactly what makes it a promise.',
     },
     moral: 'A promise is worth keeping precisely when it is hard.',
+    signatureDetail:
+      "A small keepsake (a carved seal) from the dying ally stays visible in-frame throughout the tale, physically tying the years-later choice back to the original promise.",
     sceneBeats: ["The dying ally's request", 'The vow', 'Years pass', 'The cost becomes clear', 'The choice', 'The kept promise'],
   }),
   t({
@@ -260,6 +282,8 @@ export const TALES = [
       explanation: 'Each had a chance to stop and think about what they were bringing back, and none did until too late.',
     },
     moral: 'Skill without thinking first can be dangerous.',
+    signatureDetail:
+      "The bones assemble in a fast, fun magic-trick-style flourish (never gory), and the color grade shifts a full stop cooler the instant the lion's eyes open — a visual uh-oh before anyone says a word.",
     sceneBeats: ['The training', 'Finding the bones', 'Each skill shown off in turn', 'The lion wakes', 'The lesson learned'],
   }),
   t({
@@ -282,6 +306,8 @@ export const TALES = [
       explanation: 'The head is what makes someone who they truly are.',
     },
     moral: 'What makes someone themselves runs deeper than appearances.',
+    signatureDetail:
+      "The goddess's mercy is shown purely as warm gold particle light gathering and pulsing around the temple — the offerings themselves are never shown, only their glowing aftermath.",
     sceneBeats: ['The temple', 'The offering', 'The second offering', "Madanasundari's prayer", "The goddess's mercy", 'The mix-up'],
   }),
   t({
@@ -300,6 +326,8 @@ export const TALES = [
       explanation: 'She kept everyone safe and lost nothing, which neither fighting nor fleeing could guarantee.',
     },
     moral: 'A clever mind can win what force cannot.',
+    signatureDetail:
+      "The caravan's cargo — dyed silks, spice-sacks, painted pottery — becomes the whole scene's palette, making this the single most saturated, market-day-colorful environment in the library.",
     sceneBeats: ['The caravan sets out', 'The bandits appear', 'The demand', 'The riddle-bet', 'The clever win', 'Safe passage'],
   }),
   t({
@@ -318,6 +346,8 @@ export const TALES = [
       explanation: "A truly wise person doesn't need to shout to be believed — time and character prove it for them.",
     },
     moral: 'True character proves itself without needing to argue.',
+    signatureDetail:
+      "Deliberately echoes Tale 10's 'wonder' grade (both are things witnessed, not fought for) but framed from a gently rolling ship's deck, so it reads as a real voyage rather than a repeat of the same scene.",
     sceneBeats: ['The false rumor', 'The quiet choice to travel', 'The sea voyage', "The golden island's wonder", 'The journey home', 'Vindication'],
   }),
   t({
@@ -336,6 +366,8 @@ export const TALES = [
       explanation: 'His servants only did their duty; he alone was willing to give everything for someone who owed him nothing back.',
     },
     moral: 'True greatness gives without being owed anything.',
+    signatureDetail:
+      "The site's only real weather event — visible wind-driven rain and swinging lanterns at the gate — which fully calms into still night air the instant the family's devotion is offered.",
     sceneBeats: ['The storm-night watch', 'The vision', 'The family’s devotion, one by one', 'The king watching in secret', 'The king’s own offering', 'All are restored'],
   }),
   t({
@@ -358,6 +390,8 @@ export const TALES = [
       explanation: 'A single hair hidden under seven mattresses left a real mark — proof that could be checked on the spot.',
     },
     moral: 'A claim proven with evidence beats one only spoken.',
+    signatureDetail:
+      'Played for genuine comedy — exaggerated close-up inserts for each test (the single hair, a lifted mattress corner), the most outright funny staging in the whole library.',
     sceneBeats: ['The tortoise task', 'The argument', 'The journey to the king', 'Each test in turn', 'The proof', 'The verdict'],
   }),
   t({
@@ -376,6 +410,8 @@ export const TALES = [
       explanation: 'Courage that goes unseen is still courage, and hers may be greater for having asked for no credit.',
     },
     moral: 'Quiet courage is still courage.',
+    signatureDetail:
+      "The site's one real 'strategy' sequence — a torch-lit map table with glowing troop-movement light-trails across a miniature terrain model; actual combat is never shown on screen.",
     sceneBeats: ['The king is wounded', 'The queen steps up quietly', 'Rallying the people', 'The clever defense', 'The invaders turned back', 'The truth revealed'],
   }),
   t({
@@ -394,6 +430,8 @@ export const TALES = [
       explanation: 'Knowing whom to ask is its own kind of wisdom, but pretending the idea was entirely hers would not be honest.',
     },
     moral: 'Honesty about help is its own kind of wisdom.',
+    signatureDetail:
+      'Vidagdha gets his own small character-performance loop (head-tilts, feather-fluffs, a proud little chest-puff) — the first non-Vikram/Betal character in the library with dedicated personality animation.',
     sceneBeats: ["The court's dispute", 'No advisor can solve it', 'The princess consults her parrot', 'The clever answer', 'The credit given honestly'],
   }),
   t({
@@ -412,6 +450,8 @@ export const TALES = [
       explanation: 'Patience and honesty, not strength, are what answered the yaksha correctly.',
     },
     moral: 'Patience and honesty solve what strength cannot.',
+    signatureDetail:
+      "The lake's surface itself is the 'character' — it ripples into a suggestion of eyes and a mouth when the yaksha speaks, rather than giving the yaksha a separate humanoid model to build.",
     sceneBeats: ['The forest lake', "The brothers' warning ignored", 'They fall', 'The prince listens', 'The riddles answered', 'The brothers wake'],
   }),
   t({
@@ -430,6 +470,8 @@ export const TALES = [
       explanation: 'Real friendship is proven exactly when fortunes are unequal and help is given without being asked.',
     },
     moral: 'True friendship shows most when fortunes differ.',
+    signatureDetail:
+      'The years-apart jump is told through one continuous camera move across a single tree in frame going from bare branches to full bloom, instead of a hard cut.',
     sceneBeats: ['The childhood friendship', 'Years apart', 'Hard times', 'The soldier hears', 'The quiet help', 'Reunion'],
   }),
   t({
@@ -448,6 +490,8 @@ export const TALES = [
       explanation: "The son's devotion was to people he loved; the king's was to a stranger's love he simply respected.",
     },
     moral: 'Devotion can honor even a stranger’s love.',
+    signatureDetail:
+      'The shoulder-baskets swing in rhythm with the walk cycle as a deliberate, gentle repeating motion held on-screen longer than usual — one of the only times the site lingers, for emotional weight.',
     sceneBeats: ['The promise', 'The mountain path', 'The shoulder-baskets', 'The king observes', 'The secret help', "The journey's safe end"],
   }),
   t({
@@ -470,6 +514,8 @@ export const TALES = [
       explanation: "Loyalty tested by nothing isn't loyalty at all — his was tested by real need.",
     },
     moral: 'Loyalty means most when it costs something.',
+    signatureDetail:
+      "The treasury gold catches light in a deliberately tempting, gleaming way during the offer, then goes flat and dull-lit the instant the servant refuses — light doing the moral work instead of dialogue.",
     sceneBeats: ['The offer', 'The temptation', 'The choice', 'Exposing the plot', "The king's gratitude"],
   }),
   t({
@@ -488,6 +534,8 @@ export const TALES = [
       explanation: "It didn't rely on who argued louder, only on who actually knew the truth — the fairest kind of test there is.",
     },
     moral: 'The fairest test rewards truth, not volume.',
+    signatureDetail:
+      'The disputed field gets one brief, direct overhead shot — like a page from a storybook — the only top-down camera angle used anywhere in the library.',
     sceneBeats: ['The dispute', 'Both farmers equally certain', "The judge's clever test", 'The details asked', 'The truth revealed', 'The field returned'],
   }),
   t({
@@ -510,6 +558,8 @@ export const TALES = [
       explanation: "Vikram asked only that these twenty-five stories be told and told again, forever, to anyone who'd listen.",
     },
     moral: 'A good story, shared freely, is its own treasure.',
+    signatureDetail:
+      "The only tale allowed to break the 'one background per beat' rule — the impossible riddle is staged with the two children's family tree floating as a glowing diagram between Vikram and Betal, and the finale's light that banishes Kshantishila deliberately reuses the exact gold-particle language from the Home Page origin sequence, so the whole site visually rhymes from its first scene to its last.",
     sceneBeats: [
       'The impossible riddle',
       "Vikram's silence",

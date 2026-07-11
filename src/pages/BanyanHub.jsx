@@ -5,6 +5,7 @@ import Fireflies from '../components/Fireflies.jsx';
 import BanyanTree from '../components/BanyanTree.jsx';
 import Lantern from '../components/Lantern.jsx';
 import BetalSprite from '../components/BetalSprite.jsx';
+import JourneyTransition from '../components/JourneyTransition.jsx';
 import { TALES } from '../data/tales.js';
 import { LANTERN_POSITIONS } from '../data/lanternPositions.js';
 import { useStoryStore } from '../store/useStoryStore.js';
@@ -17,8 +18,7 @@ export default function BanyanHub() {
   const sequentialMode = useStoryStore((s) => s.settings.sequentialMode);
 
   const [hoveredIndex, setHoveredIndex] = useState(null);
-  const [selectedTale, setSelectedTale] = useState(null);
-  const [bursting, setBursting] = useState(false);
+  const [journeyTale, setJourneyTale] = useState(null);
 
   const completedCount = completedTaleIds.length;
 
@@ -38,9 +38,7 @@ export default function BanyanHub() {
   const confirmSelect = (tale, locked) => {
     if (locked) return;
     audio.playSfx('lantern-select', null);
-    setSelectedTale(tale);
-    setBursting(true);
-    setTimeout(() => navigate(`/story/${tale.id}`), 900);
+    setJourneyTale(tale);
   };
 
   const surpriseMe = () => {
@@ -151,22 +149,12 @@ export default function BanyanHub() {
         {completedCount} of {TALES.length} tales explored
       </div>
 
-      {/* lantern-bursts-into-light transition (brief §9) */}
-      <AnimatePresence>
-        {bursting && selectedTale && (
-          <motion.div
-            className="absolute inset-0 z-40"
-            style={{
-              background: `radial-gradient(circle at ${lanterns.find((l) => l.tale.id === selectedTale.id)?.pos.x}% ${
-                lanterns.find((l) => l.tale.id === selectedTale.id)?.pos.y
-              }%, ${selectedTale.colorAccent} 0%, transparent 60%)`,
-            }}
-            initial={{ opacity: 0, scale: 0.3 }}
-            animate={{ opacity: 1, scale: 6 }}
-            transition={{ duration: 0.9, ease: 'easeIn' }}
-          />
-        )}
-      </AnimatePresence>
+      {/* the reusable "flight through light" Journey Transition (brief §9) */}
+      <JourneyTransition
+        active={!!journeyTale}
+        moodTag={journeyTale?.moodTag}
+        onComplete={() => navigate(`/story/${journeyTale.id}`)}
+      />
     </div>
   );
 }

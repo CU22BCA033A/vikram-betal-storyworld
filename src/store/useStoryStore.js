@@ -17,6 +17,12 @@ export const useStoryStore = create(
       isCompleted: (taleId) => get().completedTaleIds.includes(taleId),
       visitedCountToday: 0,
 
+      // --- Origin Sequence (brief §8) ---
+      // Remembers a returning visitor's choice to skip the intro so it
+      // never nags on every visit; a "Replay Origin Story" control resets it.
+      introSkipped: false,
+      setIntroSkipped: (value) => set({ introSkipped: value }),
+
       // --- Settings ---
       settings: {
         musicVolume: 0.6,
@@ -42,6 +48,7 @@ export const useStoryStore = create(
       partialize: (state) => ({
         completedTaleIds: state.completedTaleIds,
         settings: state.settings,
+        introSkipped: state.introSkipped,
       }),
     }
   )

@@ -1,9 +1,17 @@
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { useStoryStore } from '../store/useStoryStore.js';
 
 export default function Settings() {
+  const navigate = useNavigate();
   const settings = useStoryStore((s) => s.settings);
   const updateSettings = useStoryStore((s) => s.updateSettings);
+  const introSkipped = useStoryStore((s) => s.introSkipped);
+  const setIntroSkipped = useStoryStore((s) => s.setIntroSkipped);
+
+  const replayOriginStory = () => {
+    setIntroSkipped(false);
+    navigate('/');
+  };
 
   const sliders = [
     { key: 'musicVolume', label: 'Music' },
@@ -67,6 +75,16 @@ export default function Settings() {
             <option value="kn">Kannada (coming soon)</option>
           </select>
         </label>
+
+        {introSkipped && (
+          <button
+            type="button"
+            onClick={replayOriginStory}
+            className="rounded-full bg-[#F4A623] px-6 py-3 font-display font-semibold text-[#2a1a06]"
+          >
+            Replay the Origin Story
+          </button>
+        )}
       </div>
     </div>
   );
